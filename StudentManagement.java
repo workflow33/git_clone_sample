@@ -1,16 +1,19 @@
 public class StudentManagement {
 
-    public static void main(String[] args) {
+  public static void main(String[] args) {
 
-        String studentName = "Rahul";
-        int studentAge = 21;
-        String course = "Java";
+    String name = "Rahul";
+    int age = 21;
+    int marks = 85;
 
-        System.out.println("Student Management System");
-        System.out.println("-------------------------");
+    System.out.println("Student Name: " + name);
+    System.out.println("Student Age: " + age);
+    System.out.println("Student Marks: " + marks);
 
-        System.out.println("Student Name: " + studentName);
-        System.out.println("Student Age: " + studentAge);
-        System.out.println("Course: " + course);
+    if (marks >= 50) {
+      System.out.println("Result: PASS");
+    } else {
+      System.out.println("Result: FAIL");
     }
+  }
 }
